@@ -1,0 +1,31 @@
+# Student Progress Report
+
+**Name:** <<Name>>
+
+## Academic Performance
+
+| Subject         | Marks |
+|-----------------|-------|
+| Maths           | <<Maths>> |
+| English         | <<English>> |
+| Int. Science    | <<Int_Science>> |
+| Z/L             | <<Z_L>> |
+| Social Studies  | <<Social_Studies>> |
+| C.T.S           | <<C_T_S>> |
+| S.P.1           | <<S_P_1>> |
+| S.P.2           | <<S_P_2>> |
+
+**Total:** <<Total>>
+**Position:** <<Position>>
+
+## Performance Bar Graph
+
+[Insert Bar Graph Here]
+
+---
+
+**Teacher's Remarks:**
+
+[Add remarks here]
+
+---

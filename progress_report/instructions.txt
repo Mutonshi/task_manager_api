@@ -1,0 +1,59 @@
+Here are the instructions to create your student progress report:
+
+## Part 1: Working with Excel
+
+1.  **Open the CSV file in Excel:**
+    *   Open Microsoft Excel.
+    *   Go to `File` > `Open` and browse for the `student_data.csv` file.
+    *   Excel will open the file and display the data in a spreadsheet.
+
+2.  **Calculate the 'Total' marks:**
+    *   In the first empty column after `S.P.2`, type the heading `Total`.
+    *   In the cell below the `Total` heading, enter the following formula to calculate the total marks for the first student: `=SUM(B2:J2)` (assuming 'Maths' is in column B and 'S.P.2' is in column J).
+    *   Press `Enter`.
+    *   Click on the cell with the formula, and then drag the small square at the bottom-right corner of the cell down to calculate the total for all students.
+
+3.  **Calculate the 'Position':**
+    *   In the next empty column, type the heading `Position`.
+    *   In the cell below the `Position` heading, enter the following formula to rank the students based on their total marks: `=RANK(K2, $K$2:$K$6)` (assuming 'Total' is in column K and there are 5 students).
+    *   Press `Enter`.
+    *   Drag the formula down for all students.
+
+4.  **Create Bar Graphs:**
+    *   Select the data you want to include in the graph (e.g., `Name` and the subject columns).
+    *   Go to the `Insert` tab in Excel and choose a `Bar Chart` from the `Charts` group.
+    *   Customize the chart with a title, axis labels, and colors to your liking.
+    *   You can create a separate chart for each student or a single chart comparing all students.
+
+5.  **Save the Excel file:**
+    *   Save your Excel file as `student_data.xlsx`.
+
+## Part 2: Working with Word
+
+1.  **Open the Word Template:**
+    *   Open Microsoft Word.
+    *   Open the `report_template.txt` file. You can copy and paste the content into a new Word document.
+
+2.  **Link the Excel data using Mail Merge:**
+    *   Go to the `Mailings` tab in Word.
+    *   Click on `Start Mail Merge` and select `Step-by-Step Mail Merge Wizard`.
+    *   Follow the wizard's instructions:
+        *   Select `Letters` as the document type.
+        *   Choose `Use the current document`.
+        *   For recipients, select `Use an existing list` and browse for your `student_data.xlsx` file.
+        *   Select the sheet that contains your student data.
+
+3.  **Insert the Merge Fields:**
+    *   Replace the `<<FieldName>>` placeholders in your Word document with the actual fields from your Excel file.
+    *   Click on `Insert Merge Field` in the `Mailings` tab and select the corresponding field for each placeholder (e.g., replace `<<Name>>` with the `Name` field).
+
+4.  **Insert the Bar Graph:**
+    *   Go back to your Excel file and copy the bar graph you created.
+    *   Paste the graph into the Word document where it says `[Insert Bar Graph Here]`.
+
+5.  **Decorate the Interface:**
+    *   Use Word's formatting options to add colors, change fonts, and add a page border to make the report visually appealing.
+
+6.  **Preview and Finish the Merge:**
+    *   Preview the reports for each student by clicking the arrow buttons in the `Mailings` tab.
+    *   Click `Finish & Merge` to either print the reports or create a new document with all the individual reports.
